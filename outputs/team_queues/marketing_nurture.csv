@@ -1,0 +1,82 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0051,MQL,Marketing Nurture,45,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0186,MQL,Marketing Nurture,45,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0085,MQL,Marketing Nurture,42,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0035,MQL,Marketing Nurture,40,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0050,MQL,Marketing Nurture,40,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0076,MQL,Marketing Nurture,40,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0079,MQL,Marketing Nurture,37,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0143,MQL,Marketing Nurture,37,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0046,MQL,Marketing Nurture,35,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0060,MQL,Marketing Nurture,34,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0192,MQL,Marketing Nurture,34,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0176,MQL,Marketing Nurture,31,Medium,Score of 30–59 indicates marketing-qualified engagement.
+L0209,Subscriber,Marketing Nurture,29,Low,New lead; nurture until qualification signals are observed.
+L0132,Subscriber,Marketing Nurture,28,Low,New lead; nurture until qualification signals are observed.
+L0150,Subscriber,Marketing Nurture,28,Low,New lead; nurture until qualification signals are observed.
+L0112,Subscriber,Marketing Nurture,27,Low,New lead; nurture until qualification signals are observed.
+L0099,Disqualified,Marketing Nurture,25,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0089,Subscriber,Marketing Nurture,23,Low,New lead; nurture until qualification signals are observed.
+L0052,Subscriber,Marketing Nurture,22,Low,New lead; nurture until qualification signals are observed.
+L0140,Subscriber,Marketing Nurture,22,Low,New lead; nurture until qualification signals are observed.
+L0095,Subscriber,Marketing Nurture,21,Low,New lead; nurture until qualification signals are observed.
+L0120,Subscriber,Marketing Nurture,21,Low,New lead; nurture until qualification signals are observed.
+L9003,Subscriber,Marketing Nurture,21,Low,New lead; nurture until qualification signals are observed.
+L9008,Subscriber,Marketing Nurture,21,Low,New lead; nurture until qualification signals are observed.
+L0067,Subscriber,Marketing Nurture,20,Low,New lead; nurture until qualification signals are observed.
+L0101,Subscriber,Marketing Nurture,20,Low,New lead; nurture until qualification signals are observed.
+L0149,Subscriber,Marketing Nurture,20,Low,New lead; nurture until qualification signals are observed.
+L0160,Subscriber,Marketing Nurture,20,Low,New lead; nurture until qualification signals are observed.
+L0167,Subscriber,Marketing Nurture,20,Low,New lead; nurture until qualification signals are observed.
+L0216,Disqualified,Marketing Nurture,20,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0156,Subscriber,Marketing Nurture,19,Low,New lead; nurture until qualification signals are observed.
+L0229,Subscriber,Marketing Nurture,19,Low,New lead; nurture until qualification signals are observed.
+L0047,Subscriber,Marketing Nurture,17,Low,New lead; nurture until qualification signals are observed.
+L0020,Subscriber,Marketing Nurture,16,Low,New lead; nurture until qualification signals are observed.
+L0125,Subscriber,Marketing Nurture,16,Low,New lead; nurture until qualification signals are observed.
+L0163,Subscriber,Marketing Nurture,16,Low,New lead; nurture until qualification signals are observed.
+L9000,Disqualified,Marketing Nurture,16,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L9005,Subscriber,Marketing Nurture,16,Low,New lead; nurture until qualification signals are observed.
+L0042,Subscriber,Marketing Nurture,15,Low,New lead; nurture until qualification signals are observed.
+L0097,Disqualified,Marketing Nurture,13,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L9004,Subscriber,Marketing Nurture,13,Low,New lead; nurture until qualification signals are observed.
+L9006,Subscriber,Marketing Nurture,13,Low,New lead; nurture until qualification signals are observed.
+L9007,Subscriber,Marketing Nurture,13,Low,New lead; nurture until qualification signals are observed.
+L9009,Subscriber,Marketing Nurture,13,Low,New lead; nurture until qualification signals are observed.
+L0080,Subscriber,Marketing Nurture,11,Low,New lead; nurture until qualification signals are observed.
+L0017,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0024,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0027,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0184,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0188,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0198,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0201,Disqualified,Marketing Nurture,10,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0210,Disqualified,Marketing Nurture,10,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0231,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0232,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0238,Subscriber,Marketing Nurture,10,Low,New lead; nurture until qualification signals are observed.
+L0166,Subscriber,Marketing Nurture,9,Low,New lead; nurture until qualification signals are observed.
+L0199,Disqualified,Marketing Nurture,8,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0230,Disqualified,Marketing Nurture,8,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L9002,Subscriber,Marketing Nurture,8,Low,New lead; nurture until qualification signals are observed.
+L0013,Subscriber,Marketing Nurture,7,Low,New lead; nurture until qualification signals are observed.
+L0057,Subscriber,Marketing Nurture,7,Low,New lead; nurture until qualification signals are observed.
+L0068,Subscriber,Marketing Nurture,7,Low,New lead; nurture until qualification signals are observed.
+L0189,Subscriber,Marketing Nurture,7,Low,New lead; nurture until qualification signals are observed.
+L0107,Subscriber,Marketing Nurture,6,Low,New lead; nurture until qualification signals are observed.
+L0169,Subscriber,Marketing Nurture,6,Low,New lead; nurture until qualification signals are observed.
+L0002,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0004,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0011,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0086,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0137,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0155,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0161,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0204,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0208,Subscriber,Marketing Nurture,5,Low,New lead; nurture until qualification signals are observed.
+L0177,Subscriber,Marketing Nurture,1,Low,New lead; nurture until qualification signals are observed.
+L0219,Subscriber,Marketing Nurture,1,Low,New lead; nurture until qualification signals are observed.
+L0034,Disqualified,Marketing Nurture,0,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0087,Disqualified,Marketing Nurture,0,Low,Lead is explicitly marked disqualified; retain for suppression/nurture rules.
+L0206,Subscriber,Marketing Nurture,0,Low,New lead; nurture until qualification signals are observed.
+L0235,Subscriber,Marketing Nurture,0,Low,New lead; nurture until qualification signals are observed.

@@ -1,0 +1,9 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0226,Opportunity,Enterprise Sales,87,High,Open opportunity with enterprise-sized company or value.
+L0197,Opportunity,Enterprise Sales,78,High,Open opportunity with enterprise-sized company or value.
+L0217,Opportunity,Enterprise Sales,77,High,Open opportunity with enterprise-sized company or value.
+L0018,Opportunity,Enterprise Sales,60,High,Open opportunity with enterprise-sized company or value.
+L0094,SQL,Enterprise Sales,65,Medium,Qualified or high-scoring lead at an enterprise-sized company.
+L0078,SQL,Enterprise Sales,60,Medium,Qualified or high-scoring lead at an enterprise-sized company.
+L0153,SQL,Enterprise Sales,60,Medium,Qualified or high-scoring lead at an enterprise-sized company.
+L0104,Opportunity,Enterprise Sales,41,Medium,Open opportunity with enterprise-sized company or value.

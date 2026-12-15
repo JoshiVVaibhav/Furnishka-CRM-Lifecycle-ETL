@@ -1,0 +1,30 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0063,Opportunity,Inside Sales,75,High,Open opportunity requires sales follow-up.
+L0142,Opportunity,Inside Sales,75,High,Open opportunity requires sales follow-up.
+L0223,Opportunity,Inside Sales,74,High,Open opportunity requires sales follow-up.
+L0083,Opportunity,Inside Sales,72,High,Open opportunity requires sales follow-up.
+L0147,Opportunity,Inside Sales,70,High,Open opportunity requires sales follow-up.
+L0172,Opportunity,Inside Sales,70,High,Open opportunity requires sales follow-up.
+L0233,Opportunity,Inside Sales,70,High,Open opportunity requires sales follow-up.
+L0016,Opportunity,Inside Sales,65,High,Open opportunity requires sales follow-up.
+L0098,Opportunity,Inside Sales,65,High,Open opportunity requires sales follow-up.
+L0158,Opportunity,Inside Sales,65,High,Open opportunity requires sales follow-up.
+L0033,Opportunity,Inside Sales,60,High,Open opportunity requires sales follow-up.
+L0081,Opportunity,Inside Sales,60,High,Open opportunity requires sales follow-up.
+L0124,Opportunity,Inside Sales,60,High,Open opportunity requires sales follow-up.
+L0009,SQL,Inside Sales,53,Medium,Lead status is qualified or reproducible score is at least 60.
+L0108,SQL,Inside Sales,53,Medium,Lead status is qualified or reproducible score is at least 60.
+L0185,SQL,Inside Sales,50,Medium,Lead status is qualified or reproducible score is at least 60.
+L0173,SQL,Inside Sales,47,Medium,Lead status is qualified or reproducible score is at least 60.
+L0136,SQL,Inside Sales,45,Medium,Lead status is qualified or reproducible score is at least 60.
+L0205,SQL,Inside Sales,45,Medium,Lead status is qualified or reproducible score is at least 60.
+L0214,SQL,Inside Sales,45,Medium,Lead status is qualified or reproducible score is at least 60.
+L0036,Opportunity,Inside Sales,41,Medium,Open opportunity requires sales follow-up.
+L0145,SQL,Inside Sales,40,Medium,Lead status is qualified or reproducible score is at least 60.
+L0179,SQL,Inside Sales,40,Medium,Lead status is qualified or reproducible score is at least 60.
+L0190,SQL,Inside Sales,40,Medium,Lead status is qualified or reproducible score is at least 60.
+L0213,SQL,Inside Sales,40,Medium,Lead status is qualified or reproducible score is at least 60.
+L0141,SQL,Inside Sales,37,Medium,Lead status is qualified or reproducible score is at least 60.
+L0239,Opportunity,Inside Sales,26,Medium,Open opportunity requires sales follow-up.
+L0180,SQL,Inside Sales,25,Medium,Lead status is qualified or reproducible score is at least 60.
+L0012,SQL,Inside Sales,23,Medium,Lead status is qualified or reproducible score is at least 60.

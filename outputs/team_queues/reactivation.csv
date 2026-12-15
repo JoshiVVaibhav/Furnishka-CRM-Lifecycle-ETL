@@ -1,0 +1,23 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0117,Dormant,Reactivation,29,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0073,Lapsed Customer,Reactivation,25,Low,Most recent contract expired more than 180 days ago.
+L0131,Dormant,Reactivation,24,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0070,Dormant,Reactivation,23,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0164,Dormant,Reactivation,23,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0105,Dormant,Reactivation,21,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0126,Dormant,Reactivation,19,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0090,Dormant,Reactivation,17,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0115,Dormant,Reactivation,15,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0053,Dormant,Reactivation,14,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0003,Dormant,Reactivation,13,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0084,Dormant,Reactivation,13,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0069,Dormant,Reactivation,10,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0116,Lapsed Customer,Reactivation,10,Low,Most recent contract expired more than 180 days ago.
+L0128,Dormant,Reactivation,10,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0165,Lapsed Customer,Reactivation,10,Low,Most recent contract expired more than 180 days ago.
+L0171,Dormant,Reactivation,10,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0194,Dormant,Reactivation,10,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0237,Dormant,Reactivation,10,Low,No higher-priority lifecycle signal and lead is older than 90 days.
+L0130,Lapsed Customer,Reactivation,1,Low,Most recent contract expired more than 180 days ago.
+L0029,Lapsed Customer,Reactivation,0,Low,Most recent contract expired more than 180 days ago.
+L0054,Dormant,Reactivation,0,Low,No higher-priority lifecycle signal and lead is older than 90 days.

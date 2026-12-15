@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Generated database and logs
+outputs/*.sqlite
+outputs/*.db
+outputs/*.log
+crm_lifecycle_etl/data/raw/*.csv

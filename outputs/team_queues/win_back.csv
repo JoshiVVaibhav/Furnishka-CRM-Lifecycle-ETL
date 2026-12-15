@@ -1,0 +1,13 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0144,Lapsed Customer,Win-back,21,Medium,Most recent contract expired within 180 days.
+L0203,Lapsed Customer,Win-back,21,Medium,Most recent contract expired within 180 days.
+L0065,Lapsed Customer,Win-back,20,Medium,Most recent contract expired within 180 days.
+L0025,Lost,Win-back,15,Medium,Lead is explicitly marked lost and has no current customer contract.
+L0111,Lapsed Customer,Win-back,15,Medium,Most recent contract expired within 180 days.
+L0196,Lapsed Customer,Win-back,15,Medium,Most recent contract expired within 180 days.
+L0061,Lost,Win-back,10,Medium,Lead is explicitly marked lost and has no current customer contract.
+L0221,Lost,Win-back,5,Medium,Lead is explicitly marked lost and has no current customer contract.
+L9001,Lost,Win-back,3,Medium,Lead is explicitly marked lost and has no current customer contract.
+L0072,Lost,Win-back,0,Medium,Lead is explicitly marked lost and has no current customer contract.
+L0110,Lost,Win-back,0,Medium,Lead is explicitly marked lost and has no current customer contract.
+L0134,Lost,Win-back,0,Medium,Lead is explicitly marked lost and has no current customer contract.

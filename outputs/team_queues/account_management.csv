@@ -1,0 +1,12 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0103,Active Customer,Account Management,37,Medium,Customer has an active contract outside the renewal window.
+L0005,Active Customer,Account Management,28,Medium,Customer has an active contract outside the renewal window.
+L0058,Active Customer,Account Management,20,Medium,Customer has an active contract outside the renewal window.
+L0064,Active Customer,Account Management,18,Medium,Customer has an active contract outside the renewal window.
+L0148,Active Customer,Account Management,15,Medium,Customer has an active contract outside the renewal window.
+L0032,Active Customer,Account Management,11,Medium,Customer has an active contract outside the renewal window.
+L0022,Active Customer,Account Management,10,Medium,Customer has an active contract outside the renewal window.
+L0218,Active Customer,Account Management,10,Medium,Customer has an active contract outside the renewal window.
+L0041,Active Customer,Account Management,5,Medium,Customer has an active contract outside the renewal window.
+L0168,Active Customer,Account Management,5,Medium,Customer has an active contract outside the renewal window.
+L0181,Active Customer,Account Management,5,Medium,Customer has an active contract outside the renewal window.

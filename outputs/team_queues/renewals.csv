@@ -1,0 +1,5 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0174,Renewal,Renewals,28,High,Subscription contract ends within the next 90 days.
+L0121,Renewal,Renewals,25,High,Subscription contract ends within the next 90 days.
+L0138,Renewal,Renewals,10,High,Subscription contract ends within the next 90 days.
+L0031,Renewal,Renewals,44,Medium,Subscription contract ends within the next 90 days.

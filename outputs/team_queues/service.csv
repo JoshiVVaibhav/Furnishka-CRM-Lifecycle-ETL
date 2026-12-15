@@ -1,0 +1,5 @@
+lead_id,lifecycle_stage,team,score,priority,routing_reason
+L0133,Service,Service,12,High,"High-severity open, pending, or escalated support ticket."
+L0139,Service,Service,10,High,"High-severity open, pending, or escalated support ticket."
+L0175,Service,Service,5,High,"High-severity open, pending, or escalated support ticket."
+L0123,Service,Service,0,High,"High-severity open, pending, or escalated support ticket."
